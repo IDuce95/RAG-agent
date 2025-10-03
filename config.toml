@@ -1,0 +1,48 @@
+[llm]
+model = "gpt-4o-mini"
+temperature = 0.7
+max_tokens = 1000
+
+[embeddings]
+model = "text-embedding-3-small"
+batch_size = 100
+
+[vector_db]
+type = "faiss"
+
+[vector_db.faiss]
+index_path = "data/faiss_index"
+
+[vector_db.qdrant]
+host = "qdrant"
+port = 6333
+collection_name = "langchain_docs"
+grpc_port = 6334
+
+[documents]
+docs_path = "docs"
+chunk_size = 1000
+chunk_overlap = 200
+
+[retrieval]
+top_k = 4
+score_threshold = 0.7
+
+[agent]
+max_iterations = 10
+system_message = "You are a helpful AI assistant specialized in LangChain. Use the RAG tool when questions are about LangChain, otherwise answer directly."
+
+[streamlit]
+title = "LangChain RAG Chatbot"
+page_icon = "🤖"
+host = "0.0.0.0"
+port = 8501
+
+[api]
+host = "0.0.0.0"
+port = 8000
+
+[paths]
+project_root = "."
+data_dir = "data"
+notebooks_dir = "notebooks"

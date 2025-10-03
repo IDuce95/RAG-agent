@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.env.local
+.env.*.local
+notebooks/
+.vscode/
+.idea/
+*.ipynb_checkpoints
+README.md
+docker-compose.yaml

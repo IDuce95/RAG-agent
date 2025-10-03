@@ -13,3 +13,5 @@ wheels/
 .vscode
 docs/*.pdf
 todo.txt
+data/
+*.ipynb_checkpoints

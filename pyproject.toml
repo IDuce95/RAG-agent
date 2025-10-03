@@ -1,9 +1,24 @@
 [project]
 name = "rag-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "RAG Agent with LangGraph for LangChain documentation"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "langchain>=0.3.27",
+    "langchain-openai>=0.2.14",
+    "langchain-community>=0.3.18",
+    "langgraph>=0.2.59",
+    "langchain-qdrant>=0.2.1",
+    "faiss-cpu>=1.9.0.post1",
+    "qdrant-client>=1.12.1",
+    "streamlit>=1.41.1",
+    "pypdf>=5.1.0",
+    "tomli>=2.2.1",
+    "python-dotenv>=1.0.1",
+    "ipython>=8.30.0",
+    "jupyter>=1.1.1",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "requests>=2.32.0",
 ]
