@@ -19,6 +19,16 @@ port = 6333
 collection_name = "langchain_docs"
 grpc_port = 6334
 
+[redis]
+host = "redis"
+port = 6379
+
+[kafka]
+bootstrap_servers = ["kafka:9092"]
+topics = { chat_messages = "chat-messages", chat_responses = "chat-responses", rag_queries = "rag-queries" }
+consumer_group = "rag-agent-consumers"
+auto_offset_reset = "latest"
+
 [documents]
 docs_path = "docs"
 chunk_size = 1000
